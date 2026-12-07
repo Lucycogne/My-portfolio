@@ -17,23 +17,25 @@
   --color-light-on-error: #FFFFFF;
   --color-light-error-container: #FFDAD6;
   --color-light-on-error-container: #93000A;
-  --color-light-background: #FFF8F4;
+
+  /* Warm pastel brown surface palette */
+  --color-light-background: #F3E6DA;
   --color-light-on-background: #201B14;
-  --color-light-surface: #FFF8F4;
-  --color-light-surface-dim: #E4D8CD;
-  --color-light-surface-bright: #FFF8F4;
-  --color-light-surface-container-lowest: #FFFFFF;
-  --color-light-surface-container-low: #FEF1E6;
-  --color-light-surface-container: #F8ECE1;
-  --color-light-surface-container-high: #F2E6DB;
-  --color-light-surface-container-highest: #EDE0D5;
+  --color-light-surface: #F3E6DA;
+  --color-light-surface-dim: #D9C3AE;
+  --color-light-surface-bright: #F8EFE6;
+  --color-light-surface-container-lowest: #FAF3EC;
+  --color-light-surface-container-low: #EAD9C8;
+  --color-light-surface-container: #E3CEBA;
+  --color-light-surface-container-high: #DBC2AC;
+  --color-light-surface-container-highest: #D2B69D;
   --color-light-on-surface: #201B14;
-  --color-light-surface-variant: #F8DCDD;
-  --color-light-on-surface-variant: #554243;
-  --color-light-outline: #887273;
-  --color-light-outline-variant: #DAC0C1;
-  --color-light-inverse-surface: #362F28;
-  --color-light-inverse-on-surface: #FBEFE3;
+  --color-light-surface-variant: #ECD9CE;
+  --color-light-on-surface-variant: #4F3E38;
+  --color-light-outline: #856E66;
+  --color-light-outline-variant: #CEB5A7;
+  --color-light-inverse-surface: #332922;
+  --color-light-inverse-on-surface: #F7EBE0;
   --color-light-inverse-primary: #FFB2B8;
   --color-light-shadow: #000000;
   --color-light-scrim: #000000;
@@ -123,23 +125,32 @@
   --ease-image-hover: cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }
 
-@keyframes editorialFadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
+.pastel-brown-canvas {
+  background-color: #f3e6da;
+  background-image:
+    radial-gradient(ellipse 85% 60% at 15% 18%, rgba(210, 178, 150, 0.26), transparent 65%),
+    radial-gradient(ellipse 75% 55% at 88% 72%, rgba(196, 159, 128, 0.2), transparent 65%);
+}
+
+@keyframes cinemaDrift {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
   }
-  to {
-    opacity: 1;
-    transform: translateY(0);
+  50% {
+    transform: scale(1.05) translate3d(-0.6%, -0.6%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
   }
 }
 
-.reveal-section {
-  animation: editorialFadeIn 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+.hero-cinema-drift {
+  animation: cinemaDrift 20s ease-in-out infinite;
+  will-change: transform;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .reveal-section {
+  .hero-cinema-drift {
     animation: none;
   }
 }
