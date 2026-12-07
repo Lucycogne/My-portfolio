@@ -1,0 +1,829 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucy Cogne — Communication, Marketing &amp; Creative Content</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a99e5825657692ad===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#4C0315',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6A1B29',
+        'light-on-primary-container': '#EE828D',
+        'light-secondary': '#805256',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFC2C6',
+        'light-on-secondary-container': '#7B4D51',
+        'light-tertiary': '#00291C',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#00412E',
+        'light-on-tertiary-container': '#76AD94',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F4',
+        'light-on-background': '#201B14',
+        'light-surface': '#FFF8F4',
+        'light-surface-dim': '#E4D8CD',
+        'light-surface-bright': '#FFF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FEF1E6',
+        'light-surface-container': '#F8ECE1',
+        'light-surface-container-high': '#F2E6DB',
+        'light-surface-container-highest': '#EDE0D5',
+        'light-on-surface': '#201B14',
+        'light-surface-variant': '#F8DCDD',
+        'light-on-surface-variant': '#554243',
+        'light-outline': '#887273',
+        'light-outline-variant': '#DAC0C1',
+        'light-inverse-surface': '#362F28',
+        'light-inverse-on-surface': '#FBEFE3',
+        'light-inverse-primary': '#FFB2B8',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2B8',
+        'dark-on-primary': '#5F1221',
+        'dark-primary-container': '#6A1B29',
+        'dark-on-primary-container': '#EE828D',
+        'dark-secondary': '#F3B7BB',
+        'dark-on-secondary': '#4B2529',
+        'dark-secondary-container': '#683D41',
+        'dark-on-secondary-container': '#E4A9AE',
+        'dark-tertiary': '#9AD3B8',
+        'dark-on-tertiary': '#003827',
+        'dark-tertiary-container': '#00412E',
+        'dark-on-tertiary-container': '#76AD94',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#18120C',
+        'dark-on-background': '#EDE0D5',
+        'dark-surface': '#18120C',
+        'dark-surface-dim': '#18120C',
+        'dark-surface-bright': '#3F3830',
+        'dark-surface-container-lowest': '#120D08',
+        'dark-surface-container-low': '#201B14',
+        'dark-surface-container': '#241F18',
+        'dark-surface-container-high': '#2F2922',
+        'dark-surface-container-highest': '#3A342C',
+        'dark-on-surface': '#EDE0D5',
+        'dark-surface-variant': '#554243',
+        'dark-on-surface-variant': '#DAC0C1',
+        'dark-outline': '#A28B8C',
+        'dark-outline-variant': '#554243',
+        'dark-inverse-surface': '#EDE0D5',
+        'dark-inverse-on-surface': '#362F28',
+        'dark-inverse-primary': '#9B414D',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '0px',
+        'DEFAULT': '2px',
+        'md': '2px',
+        'lg': '4px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '40px',
+        'section': '96px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Playfair Display"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '76px', letterSpacing: '-1.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-md': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '500' }],
+        'display-md-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.5px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '600ms',
+        'image-hover': '500ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.25, 0.1, 0.25, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'image-hover': 'cubic-bezier(0.25, 0.46, 0.45, 0.94)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;family=Raleway:wght@300;400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @keyframes editorialFadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .reveal-section {
+      animation: editorialFadeIn 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-section {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Discreet Editorial Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 flex items-center justify-between gap-4">
+        <a href="#home" class="font-headline text-title-lg text-light-on-surface tracking-tight uppercase">
+          <span data-design-text-token="title-lg">Lucy Cogne</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-3 lg:gap-5">
+          <a href="#home" class="font-label text-label-sm uppercase text-light-primary hover:text-light-primary-container transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">Home</span>
+          </a>
+          <span class="text-light-outline-variant font-label text-label-sm" aria-hidden="true">/</span>
+          <a href="#about" class="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">About</span>
+          </a>
+          <span class="text-light-outline-variant font-label text-label-sm" aria-hidden="true">/</span>
+          <a href="#experience" class="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">Experience</span>
+          </a>
+          <span class="text-light-outline-variant font-label text-label-sm" aria-hidden="true">/</span>
+          <a href="#projects" class="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">Projects</span>
+          </a>
+          <span class="text-light-outline-variant font-label text-label-sm" aria-hidden="true">/</span>
+          <a href="#contact" class="font-label text-label-sm uppercase text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">Contact</span>
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" class="md:hidden inline-flex items-center justify-center w-10 h-10 border border-light-outline-variant bg-light-surface text-light-on-surface rounded-sm hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-lg" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-menu" aria-label="Mobile Navigation" class="hidden md:hidden border-t border-light-outline-variant bg-light-surface-container-low px-5 py-6">
+        <div class="flex flex-col gap-4">
+          <a href="#home" class="mobile-nav-link font-label text-label-lg uppercase text-light-primary">Home</a>
+          <a href="#about" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface">About</a>
+          <a href="#experience" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface">Experience</a>
+          <a href="#projects" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface">Projects</a>
+          <a href="#contact" class="mobile-nav-link font-label text-label-lg uppercase text-light-on-surface">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. HOME / LANDING PAGE -->
+      <section id="home" class="relative bg-light-inverse-surface text-light-inverse-on-surface overflow-hidden border-b border-light-outline-variant">
+        <!-- Uploaded Looping Cinema Theatre Video with Still Fallback -->
+        <div class="relative w-full min-h-[620px] md:min-h-[760px] flex items-end">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrCa2CUbV2mePqwfbGL53TvINgclTl02vNi7GpdYJ3FnlP7b5_AeqIeU4v5-RsWW7T48zhinGgiNr-LavGMCacN7uZvgT5oBkLpLGiXZ9DtB9wxTuEj-B3T8htJvfXWm41cIKqGTbvnWn1PzRKY-mdfWoHnzD_z4m6jgjMHfqIKNAvMayjKGBR_WBAJ5_GgrPldKO1FVEPUy_GQ-o7sv3whoZYyck3cQPume1GXtXRY3lwXuF9tewq6-hVC3Cw" alt aria-hidden="true" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="8dc60e05b230bb7b===../../images/hero_cinema_poster.jpg">
+          <video class="absolute inset-0 w-full h-full object-cover object-center" poster="../../images/hero_cinema_poster.jpg" autoplay muted loop playsinline aria-label="Atmospheric cinema theatre with red velvet seats and projector beam">
+            <source src="../../uploads/lucy-cogne-1-faf7d1.mp4" type="video/mp4">
+          </video>
+
+          <!-- Subtle Dark Overlay for Editorial Legibility while Preserving Red Velvet & Beam -->
+          <div class="absolute inset-0 bg-gradient-to-t from-light-scrim/80 via-light-scrim/40 to-light-scrim/25 pointer-events-none"></div>
+
+          <!-- Editorial Hero Masthead -->
+          <div class="relative z-10 w-full max-w-7xl mx-auto px-5 md:px-8 py-12 md:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+              <div class="lg:col-span-8 flex flex-col gap-4">
+                <p class="font-label text-label-sm uppercase text-light-inverse-primary tracking-widest">
+                  <span data-design-text-token="label-sm">Paris · Editorial Portfolio</span>
+                </p>
+                <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary uppercase tracking-tight text-balance">LUCY COGNE</h1>
+                <p class="font-headline italic text-headline-md text-light-inverse-on-surface">
+                  <span data-design-text-token="headline-md">Communication, Marketing &amp; Creative Content</span>
+                </p>
+              </div>
+
+              <div class="lg:col-span-4 flex flex-col items-start lg:items-end justify-end gap-6">
+                <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-inverse-on-surface lg:text-right max-w-prose text-pretty">Exploring the intersection of communication, storytelling, cinema and creative strategy.</p>
+
+                <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-3 px-6 py-3 bg-light-primary text-light-on-primary rounded-sm uppercase hover:bg-light-primary-container transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-on-primary">
+                  <span class="font-label text-label-lg" data-design-text-token="label-lg">Selected Work</span>
+                  <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_downward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. ABOUT ME -->
+      <section id="about" class="reveal-section py-16 md:py-24 border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+
+            <!-- Left Column: Editorial Portrait -->
+            <div class="lg:col-span-5 flex flex-col gap-3">
+              <div class="border border-light-outline-variant bg-light-surface-container-low p-2 rounded-sm">
+                <div class="aspect-[3/4] overflow-hidden bg-light-surface-container pt-4 px-2">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCmygHx9B1dThxjeqS4G0VZo_qokj3EoJXwMdU6DovzDYVXqiY92wmETPk-TINeImF4cEvxIYmE_VNe9HuZAk9H13a2RINGkmPNtKCTbZEwu0yEZ-j3sL9tYj3CJlwlDKkbNDYp970GwimCr91KHiuYS0j1gLN7hh24OrbUoZFacngNf8nJMaLVkK4wVuvHCUyGaY99lB8Y0EZI2LVe4yW4B7ciAM_xaKTmXVEOfKsu8u3H1mGhSSpo" alt="Portrait of Lucy Cogne" class="w-full h-full object-cover object-top" data-stitch-original-src="640c280e1891bacb===../../images/lucy_portrait.png">
+                </div>
+              </div>
+              <div class="flex items-center justify-between text-light-on-surface-variant pt-1">
+                <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">EFAP Paris — MBA</span>
+                <span class="font-label text-label-sm uppercase" data-design-text-token="label-sm">Paris, France</span>
+              </div>
+            </div>
+
+            <!-- Right Column: Narrative & Multidisciplinary Background -->
+            <div class="lg:col-span-7 flex flex-col gap-8">
+              <div class="flex flex-col gap-3 border-b border-light-outline-variant pb-6">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">01 — Profile</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-display-md text-light-on-surface text-balance">
+                  <span data-design-text-token="display-md">A little about me.</span>
+                </h2>
+              </div>
+
+              <div class="flex flex-col gap-5 max-w-prose">
+                <p class="font-body text-body-lg text-light-on-surface text-pretty">
+                  <span data-design-text-token="body-lg">I am a French communication and strategic marketing student at <strong>EFAP Paris</strong>, currently preparing an <strong>MBA specialized in Communication and Strategic Marketing</strong>, taught entirely in English.</span>
+                </p>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  <span data-design-text-token="body-md">Driven by a deep curiosity for cinema, culture, and visual narrative, my work sits where analytical strategy meets editorial craft. Whether shaping promotional campaigns for film releases, conducting on-camera interviews, or directing digital content, I bring together strategic thinking, sharp writing skills, and creative sensibility.</span>
+                </p>
+              </div>
+
+              <!-- Multidisciplinary Background Grid -->
+              <div class="pt-4 border-t border-light-outline-variant flex flex-col gap-4">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Multidisciplinary Background</span>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-3">
+                  <div class="flex items-baseline gap-3 py-2 border-b border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-primary tabular-nums">01</span>
+                    <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Digital content creation</span>
+                  </div>
+                  <div class="flex items-baseline gap-3 py-2 border-b border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-primary tabular-nums">02</span>
+                    <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Journalism &amp; storytelling</span>
+                  </div>
+                  <div class="flex items-baseline gap-3 py-2 border-b border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-primary tabular-nums">03</span>
+                    <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Cinema &amp; film promotion</span>
+                  </div>
+                  <div class="flex items-baseline gap-3 py-2 border-b border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-primary tabular-nums">04</span>
+                    <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Brand communication</span>
+                  </div>
+                  <div class="flex items-baseline gap-3 py-2 border-b border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-primary tabular-nums">05</span>
+                    <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Marketing strategy</span>
+                  </div>
+                  <div class="flex items-baseline gap-3 py-2 border-b border-light-outline-variant">
+                    <span class="font-label text-label-sm text-light-primary tabular-nums">06</span>
+                    <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">E-commerce</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. PROFESSIONAL EXPERIENCE -->
+      <section id="experience" class="reveal-section py-16 md:py-24 border-b border-light-outline-variant bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col gap-12">
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-light-outline-variant pb-6">
+            <div class="flex flex-col gap-2">
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">02 — Career &amp; Fieldwork</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-display-md text-light-on-surface">
+                <span data-design-text-token="display-md">Professional Experience</span>
+              </h2>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+              From theatrical film promotion and press junkets in Paris to independent cultural journalism and video production.
+            </p>
+          </div>
+
+          <!-- Experience Timeline Entries -->
+          <div class="flex flex-col gap-12">
+
+            <!-- Experience 1: SND -->
+            <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start bg-light-surface border border-light-outline-variant rounded-sm p-6 md:p-8">
+              <div class="lg:col-span-4 flex flex-col gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm uppercase text-light-primary tabular-nums" data-design-text-token="label-sm">January – July 2026</span>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">SND</h3>
+                  <p class="font-body text-title-md text-light-on-surface-variant" data-design-text-token="title-md">
+                    Communication &amp; Promotional Marketing Assistant
+                  </p>
+                </div>
+
+                <!-- Key Metrics Strip -->
+                <div class="grid grid-cols-2 gap-3 pt-4 border-t border-light-outline-variant">
+                  <div class="bg-light-surface-container-low p-3 rounded-sm">
+                    <span class="font-headline text-headline-md text-light-primary tabular-nums block">13</span>
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Film Releases</span>
+                  </div>
+                  <div class="bg-light-surface-container-low p-3 rounded-sm">
+                    <span class="font-headline text-headline-md text-light-primary tabular-nums block">4</span>
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Film Premieres</span>
+                  </div>
+                  <div class="bg-light-surface-container-low p-3 rounded-sm">
+                    <span class="font-headline text-headline-md text-light-primary tabular-nums block">5</span>
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Press Junkets</span>
+                  </div>
+                  <div class="bg-light-surface-container-low p-3 rounded-sm">
+                    <span class="font-headline text-headline-md text-light-primary tabular-nums block">2</span>
+                    <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Influencer Campaigns</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5 flex flex-col gap-4">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Scope &amp; Responsibilities</span>
+                <ul class="flex flex-col font-body text-body-md text-light-on-surface border-t border-light-outline-variant">
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Contributed to the communication and promotional strategies of 13 film releases.
+                  </li>
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Organized 4 film premieres, overseeing guest flow and media atmosphere.
+                  </li>
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Coordinated 5 press junkets with talent, journalists, and production teams.
+                  </li>
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Participated in 2 influencer marketing campaigns tailored to target cinema audiences.
+                  </li>
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Worked across film promotion, public relations, and media communication.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="lg:col-span-3 flex flex-col gap-2">
+                <div class="aspect-[16/10] lg:aspect-[4/3] overflow-hidden border border-light-outline-variant rounded-sm bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6H-7k1RlHTmhp4Lg4sBYOZRbvnIeSvX0l2AqZlx5-KPljQi-v23ymMOGNRGBnjm0phAUkSlEg7VTIXQHfRRwpG1tWSipxbSR0ybD-ouPdr7ZCT4Z1cVAWa94d_asQbbnl0mR_5jkRQDGbkZKonwTrTI2KbFeIU2pz96IpuPXAnM-lTsCn2YWDZ9fZM_gsk5skZTvfECrR5LhL_I2Oo_122Za0jruYBYkHi7BWH_UJZHr0fvV9NwD0" alt="Parisian cinema premiere atmosphere with burgundy velvet" class="w-full h-full object-cover" data-stitch-original-src="30a4176ad6985c66===../../images/exp_snd_cinema.jpg">
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">Film Promotion &amp; PR Still</span>
+              </div>
+            </article>
+
+            <!-- Experience 2: ONTIME -->
+            <article class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start bg-light-surface border border-light-outline-variant rounded-sm p-6 md:p-8">
+              <div class="lg:col-span-4 flex flex-col gap-4">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm uppercase text-light-primary tabular-nums" data-design-text-token="label-sm">November 2022 – Present</span>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">ONTIME</h3>
+                  <p class="font-body text-title-md text-light-on-surface-variant" data-design-text-token="title-md">
+                    Freelance Journalist
+                  </p>
+                </div>
+
+                <div class="bg-light-surface-container-low p-4 rounded-sm border-l-2 border-light-primary">
+                  <span class="font-headline text-headline-md text-light-primary tabular-nums block">50+</span>
+                  <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Interviews Prepared &amp; Conducted</span>
+                </div>
+              </div>
+
+              <div class="lg:col-span-5 flex flex-col gap-4">
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant" data-design-text-token="label-sm">Editorial &amp; Video Production</span>
+                <ul class="flex flex-col font-body text-body-md text-light-on-surface border-t border-light-outline-variant">
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Developed editorial content strategies across cultural and lifestyle formats.
+                  </li>
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Prepared and conducted more than 50 interviews with artists, creators, and industry voices.
+                  </li>
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Hosted and presented original video formats on camera.
+                  </li>
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Covered live cultural events including the Festival de Cannes red carpet, TV lines, and photocalls.
+                  </li>
+                  <li class="py-2.5 border-b border-light-outline-variant">
+                    Filmed, framed, and edited video content from raw capture to final cut.
+                  </li>
+                </ul>
+              </div>
+
+              <div class="lg:col-span-3 flex flex-col gap-2">
+                <div class="aspect-[16/10] lg:aspect-[4/3] overflow-hidden border border-light-outline-variant rounded-sm bg-light-surface-container">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAXTNYgwWZSIm4pBYpj2FTUSCc5ZBuaGRaCLdwWXYgnh4TsjbCm9D6pJs5od3bzwfn_nx_SkMgeaYDC7s6hfq6FgPeVHfUkW0L0PLkpzssAhkkIzMZbF72MFYxNmnDNbm388QjQgmvOXUO3hbNNNn_6DgpkCRsSHTHjoOVAF52-_WnfdcB8w2rlJ85wQrdxn52rQtG91ueH3ItpayAvLvR72xm3nFiaWIt4vxHzSP7k3vguJ4Za4HDweRM" alt="Lucy Cogne on set with OnTime microphone and interview notes" class="w-full h-full object-cover object-center" data-stitch-original-src="1508ae2cdd2c5308===../../images/lucy_ontime_set.jpg">
+                </div>
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase" data-design-text-token="label-sm">OnTime Set &amp; Production</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. SELECTED PROJECTS -->
+      <section id="projects" class="reveal-section py-16 md:py-24 border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col gap-10">
+
+          <div class="flex flex-col gap-6 border-b border-light-outline-variant pb-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+              <div class="flex flex-col gap-2">
+                <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">03 — Editorial Archive</span>
+                <h2 class="font-headline text-headline-lg-mobile md:text-display-md text-light-on-surface">
+                  <span data-design-text-token="display-md">Selected Projects</span>
+                </h2>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-md">
+                Curated work across cinema promotion, journalism, digital content, and brand strategy, with editable slots ready for upcoming dossiers.
+              </p>
+            </div>
+
+            <!-- Category Filter Chips -->
+            <div class="flex flex-wrap items-center gap-2.5" role="group" aria-label="Filter projects by category">
+              <button data-filter="all" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="project-filter-btn px-4 py-2 bg-light-primary text-light-on-primary border border-light-primary rounded-sm uppercase transition-colors duration-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">All</span>
+              </button>
+              <button data-filter="cinema" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="project-filter-btn px-4 py-2 bg-light-surface text-light-on-surface-variant border border-light-outline-variant rounded-sm uppercase hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Cinema &amp; Film Promotion</span>
+              </button>
+              <button data-filter="journalism" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="project-filter-btn px-4 py-2 bg-light-surface text-light-on-surface-variant border border-light-outline-variant rounded-sm uppercase hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Journalism &amp; Interviews</span>
+              </button>
+              <button data-filter="digital" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="project-filter-btn px-4 py-2 bg-light-surface text-light-on-surface-variant border border-light-outline-variant rounded-sm uppercase hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Digital Content Creation</span>
+              </button>
+              <button data-filter="brand" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="project-filter-btn px-4 py-2 bg-light-surface text-light-on-surface-variant border border-light-outline-variant rounded-sm uppercase hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Brand Communication</span>
+              </button>
+              <button data-filter="marketing" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="project-filter-btn px-4 py-2 bg-light-surface text-light-on-surface-variant border border-light-outline-variant rounded-sm uppercase hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Marketing &amp; Creative Strategy</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Editorial Project Gallery Grid -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+
+            <!-- Project 1: Cinema & Film Promotion -->
+            <article data-category="cinema" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAFqrSWMiy6ziIeTw4Aen8B65JvBicTNkl5ZvociOVOlAy-6AML79hJaLd8hld2NpxTl-ye_2YM0pnDVuN8bJDQL87QwIqoJ1pl8nTtoaE0YC7cdDpZ9ujY-eNchv3Dp05XLOspjYdOCQzbQwEd3doqFwWFh4ZrxDudKHZs60hMuKUr6HS1SLYrAcFubpcEQiK-RUOfTzXUtT0vPb0DxpYVqPAyCDHVpgEytWOhGvbl1NQ6zS47IesIy0AheA" alt="35mm cinema projector beam and burgundy velvet foreground" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="86e18b885712d3a1===../../images/proj_cinema_still.jpg">
+                </div>
+                <div class="p-6 md:p-8 flex flex-col gap-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Cinema &amp; Film Promotion</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase">SND · 2026</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Theatrical Release &amp; Premiere Campaigns
+                  </h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Promotional rollout support across 13 theatrical film releases, including 4 premieres, 5 press junkets, and 2 influencer campaigns. [Add specific film titles &amp; campaign visuals here.]
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 md:px-8 py-4 border-t border-light-outline-variant bg-light-surface flex flex-wrap items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Role: Promotional Marketing Assistant</span>
+                <span class="font-label text-label-sm text-light-primary uppercase">PR · Events · Media</span>
+              </div>
+            </article>
+
+            <!-- Project 2: Journalism & Interviews -->
+            <article data-category="journalism" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrC1bQL2dOtXDzbWKhNzDGTXLMzZtqZ58Wy4Jj-pOrQ_qsVsyYFSzZKoLu-awVDtTYIQYSDVFObHAv0vcSHDDcWpdP6biSkzwNIVGeDBehkkQU3OHV7s2L4s2CUGbNWpRbVVJna5_sraDy8IcgDWmjpkjvEHWz-LtPhKUz63QjFQZk6f8Q7c1er9bRvaBpQ2tM1pmjejkUm9c2XSsuv0rvVVs0rULoLWykgzXiqKAMcBcVp6dmtdVp9lTytCf5Mf" alt="Lucy Cogne conducting a film interview on sofa" class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="2de8e303e4fb489b===../../images/lucy_interview_sofa.jpg">
+                </div>
+                <div class="p-6 md:p-8 flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Journalism &amp; Interviews</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase">ONTIME · 2022–Present</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Cinema Interviews &amp; Cannes Coverage
+                  </h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Conducted 50+ interviews including Pierre Olivier Persin (<em>The Substance</em>), Stéphane Demoustier (<em>L’inconnu de la grande arche</em>), and Golshifteh Farahani &amp; Mina Kavani (<em>Reading Lolita in Tehran</em>), plus solo Festival de Cannes red-carpet coverage.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 md:px-8 py-4 border-t border-light-outline-variant bg-light-surface flex flex-wrap items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Role: Journalist, Host &amp; Camera</span>
+                <span class="font-label text-label-sm text-light-primary uppercase">Interviewing · Framing</span>
+              </div>
+            </article>
+
+            <!-- Project 3: Digital Content Creation (Gastronomy) -->
+            <article data-category="digital marketing" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAlB7XsieMa9A3WOmuOvQWThcT4qautUiq_UMXVR6rb3JVVLtIo3uaVrvTMmzyOuTPvJjUhFSgzpZKlT4FLcOfVXFnG6Rzg230s8e6m29B2tPLl9KGd2uIylRaBnxFAeLwwxHRI4RaX0Au2TABep2rad9C5jddV2JHw3tNAY_Zvuz7vjTLflJC1G6am_8G9GRio7AGW64zlteTPGFAFC4k47x1jKqLUngGhK-OrA5U5Wcl9sezHrZglE7sZPDU" alt="Artisanal praline chocolate bars photographed for gastronomy social content" class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="94fdb9b2ac6c255e===../../images/culinary_chocolate.jpg">
+                </div>
+                <div class="p-6 md:p-8 flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Digital Content Creation</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Up to 4.2M Views</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Gastronomy &amp; Chef Video Storytelling
+                  </h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Partnered with chefs and fine-dining restaurants to elevate their social media presence from concept to filming, editing, and performance reporting, reaching 4.2M, 599k, and 284k+ views.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 md:px-8 py-4 border-t border-light-outline-variant bg-light-surface flex flex-wrap items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Role: Concept, Shoot &amp; Edit</span>
+                <span class="font-label text-label-sm text-light-primary uppercase">Social Strategy · Video</span>
+              </div>
+            </article>
+
+            <!-- Project 4: @film_pics_ Editorial Cinema Content -->
+            <article data-category="cinema digital" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrATctlPyfUK_c0h5dm3aOgW4j56wj08Ysn01bV9l3i_IzrIH204uO5jiKgQPGIooeapisZbERYPSKwmzJbP-By1LTO06fnxKm9Ps-Pd292rzBt6ldYuJpArx4_ixEadYOWe3vpR_ffeYLVXVipgeF-vs-g3Vq0xA5EerFN12sVTpe_LLiHsh49lxdlhP-K1DD7ZWI-cJ5XUtYgr5iTBnKfbm378UfpKaKW0cVVjUYXCzdg2689GjU6wyBWQ" alt="Editorial cinema carousel graphic for @film_pics_ featuring Charlie Chaplin" class="w-full h-full object-cover object-top group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="d5411fd975164fce===../../images/filmpics_chaplin.jpg">
+                </div>
+                <div class="p-6 md:p-8 flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Cinema &amp; Digital Content</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase">@film_pics_</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Editorial Writing &amp; Cinephile Carousels
+                  </h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Directed content creation for Instagram account @film_pics_: collaborated with a graphic designer on visual carousels, researched archival film photography, and edited film excerpts in Premiere Pro.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 md:px-8 py-4 border-t border-light-outline-variant bg-light-surface flex flex-wrap items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Role: Content Creator &amp; Writer</span>
+                <span class="font-label text-label-sm text-light-primary uppercase">Premiere Pro · Research</span>
+              </div>
+            </article>
+
+            <!-- Project 5: Louise Paris Styling & E-Commerce -->
+            <article data-category="brand marketing" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-light-surface-container border-b border-light-outline-variant">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBZO_xE78DxmJCO3Uol4fY8m4ePuqUy2Zamf6o6qA1bwlFlthgk-7-BOvvGi5ITaNcSdi-KTb6oBG_ATPErsY8nA-kNojJwhxwNd8YEYNonDnkxMWDqa9DucstG19knRO1MIcCOXxN9pH6ASi-yrqyI8Kv3nVSJiflLyNrwrqKmzXLqVCfBhxriY48W7ZoNJW4l24aWeTL7wnjpL0AS9XovDFZtTbO200HPJM-gPxyy5N19T4nX5QYnkj4rx0nXckIF" alt="Parisian luxury consignment editorial styling with vintage silk scarves and linen garments" class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="7262089302d23339===../../images/louise_paris_editorial.jpg">
+                </div>
+                <div class="p-6 md:p-8 flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Brand Communication &amp; E-Commerce</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Louise Paris</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    Luxury Consignment Styling &amp; Shoots
+                  </h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    Styled curated luxury looks and directed editorial photoshoots for second-hand designer pieces, building cohesive visual universes for social media storytelling and online e-commerce listings.
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 md:px-8 py-4 border-t border-light-outline-variant bg-light-surface flex flex-wrap items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Role: Styling &amp; Digital Content</span>
+                <span class="font-label text-label-sm text-light-primary uppercase">Styling · E-Commerce</span>
+              </div>
+            </article>
+
+            <!-- Project 6: Editable Future Slot -->
+            <article data-category="marketing brand" data-component-id="card-elevated" data-component-type="card" data-component-variant="outlined" class="project-card group bg-light-surface-container-low border border-light-outline-variant rounded-sm overflow-hidden flex flex-col justify-between">
+              <div>
+                <div class="aspect-[4/3] overflow-hidden bg-light-surface-container-high border-b border-light-outline-variant flex flex-col items-center justify-center p-8 text-center gap-3">
+                  <span class="material-symbols-outlined text-3xl text-light-primary" aria-hidden="true">add_photo_alternate</span>
+                  <span class="font-headline italic text-title-lg text-light-on-surface">Editable Visual &amp; Case Study Slot</span>
+                  <span class="font-label text-label-sm uppercase text-light-on-surface-variant">Marketing &amp; Creative Strategy</span>
+                </div>
+                <div class="p-6 md:p-8 flex flex-col gap-3">
+                  <div class="flex flex-wrap items-center justify-between gap-2">
+                    <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">Marketing &amp; Creative Strategy</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Editable Slot</span>
+                  </div>
+                  <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                    [Project Title — Upcoming Case Study]
+                  </h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                    [Editable description placeholder: Reserved for your next EFAP Paris MBA strategic marketing brief or creative campaign.]
+                  </p>
+                </div>
+              </div>
+              <div class="px-6 md:px-8 py-4 border-t border-light-outline-variant bg-light-surface flex flex-wrap items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant uppercase">Role: [Your Role]</span>
+                <span class="font-label text-label-sm text-light-primary uppercase">Strategy · Storytelling</span>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. SKILLS & EXPERTISE -->
+      <section id="skills" class="reveal-section py-16 md:py-24 border-b border-light-outline-variant bg-light-surface-container">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-16 items-start">
+
+            <div class="lg:col-span-4 flex flex-col gap-3">
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">04 — Capabilities</span>
+              <h2 class="font-headline text-headline-lg-mobile md:text-display-md text-light-on-surface">
+                <span data-design-text-token="display-md">Skills &amp; Expertise</span>
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                A hybrid skillset bridging strategic marketing rigor, editorial journalism, and hands-on audiovisual storytelling.
+              </p>
+            </div>
+
+            <div class="lg:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-6">
+              <div class="border-t border-light-primary pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">01</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Strategic Communication</h3>
+              </div>
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">02</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Marketing Strategy</h3>
+              </div>
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">03</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Editorial Writing</h3>
+              </div>
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">04</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Journalism &amp; Interviewing</h3>
+              </div>
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">05</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Video Production &amp; Editing</h3>
+              </div>
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">06</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Digital Content Creation</h3>
+              </div>
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">07</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Brand Storytelling</h3>
+              </div>
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">08</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Public Relations</h3>
+              </div>
+              <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                <span class="font-label text-label-sm text-light-primary tabular-nums">09</span>
+                <h3 class="font-headline text-title-lg text-light-on-surface">Creative Direction</h3>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. CONTACT -->
+      <section id="contact" class="reveal-section py-20 md:py-28 bg-light-surface">
+        <div class="max-w-7xl mx-auto px-5 md:px-8">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end border-b border-light-outline-variant pb-16">
+
+            <div class="lg:col-span-7 flex flex-col gap-5">
+              <span class="font-label text-label-sm uppercase text-light-primary" data-design-text-token="label-sm">05 — Inquiries &amp; Collaborations</span>
+              <h2 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface uppercase tracking-tight text-balance">
+                <span data-design-text-token="display-lg">LET&#39;S CREATE SOMETHING TOGETHER.</span>
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                Open to creative collaborations, editorial commissions, film promotion projects, and strategic communication opportunities in Paris and internationally.
+              </p>
+            </div>
+
+            <div class="lg:col-span-5 flex flex-col gap-6 lg:items-end">
+              <div class="w-full lg:w-auto flex flex-col gap-4 bg-light-surface-container-low border border-light-outline-variant p-6 md:p-8 rounded-sm">
+                <div class="flex flex-col gap-1">
+                  <span class="font-label text-label-sm uppercase text-light-primary">Email</span>
+                  <a href="mailto:lucycogne@icloud.com" class="font-headline text-title-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                    lucycogne@icloud.com
+                  </a>
+                </div>
+                <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                  <span class="font-label text-label-sm uppercase text-light-primary">Phone</span>
+                  <a href="tel:+33642554519" class="font-headline text-title-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change tabular-nums">
+                    +33 6 42 55 45 19
+                  </a>
+                </div>
+                <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1">
+                  <span class="font-label text-label-sm uppercase text-light-primary">LinkedIn</span>
+                  <a href="https://www.linkedin.com/in/lucy-cogne/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 font-headline text-title-lg text-light-on-surface hover:text-light-primary transition-colors duration-state-change">
+                    <span>linkedin.com/in/lucy-cogne</span>
+                    <span class="material-symbols-outlined text-base" aria-hidden="true">arrow_outward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Editorial Footer -->
+    <footer class="bg-light-surface py-8">
+      <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-light-on-surface-variant">
+        <span class="font-label text-label-sm uppercase">© 2026 Lucy Cogne — Paris</span>
+        <span class="font-label text-label-sm uppercase">Communication · Cinema · Journalism</span>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      // Mobile menu toggle
+      var toggle = document.getElementById('mobile-menu-toggle');
+      var menu = document.getElementById('mobile-menu');
+      if (toggle && menu) {
+        toggle.addEventListener('click', function () {
+          var isHidden = menu.classList.contains('hidden');
+          menu.classList.toggle('hidden');
+          toggle.setAttribute('aria-expanded', isHidden ? 'true' : 'false');
+        });
+        var links = menu.querySelectorAll('.mobile-nav-link');
+        links.forEach(function (link) {
+          link.addEventListener('click', function () {
+            menu.classList.add('hidden');
+            toggle.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Project category filter
+      var filterButtons = document.querySelectorAll('.project-filter-btn');
+      var projectCards = document.querySelectorAll('.project-card');
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var selected = btn.getAttribute('data-filter');
+          filterButtons.forEach(function (b) {
+            var isActive = b === btn;
+            b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            if (isActive) {
+              b.classList.remove('bg-light-surface', 'text-light-on-surface-variant', 'border-light-outline-variant');
+              b.classList.add('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+            } else {
+              b.classList.remove('bg-light-primary', 'text-light-on-primary', 'border-light-primary');
+              b.classList.add('bg-light-surface', 'text-light-on-surface-variant', 'border-light-outline-variant');
+            }
+          });
+
+          projectCards.forEach(function (card) {
+            var categories = (card.getAttribute('data-category') || '').split(' ');
+            if (selected === 'all' || categories.indexOf(selected) !== -1) {
+              card.classList.remove('hidden');
+            } else {
+              card.classList.add('hidden');
+            }
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
